@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Морской бой</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Морской бой</h1>
+    <p>Игра против компьютера</p>
+  </header>
+
+  <main class="main">
+    <section class="panel" aria-label="Управление игрой">
+      <p id="status" class="status">Нажмите «Начать игру».</p>
+      <button id="startButton" class="button" type="button">Начать игру</button>
+    </section>
+
+    <section class="boards" aria-label="Игровые доски">
+      <article class="board-card">
+        <h2>Ваша доска</h2>
+        <div id="playerBoard" class="board" aria-label="Доска игрока"></div>
+      </article>
+
+      <article class="board-card">
+        <h2>Доска компьютера</h2>
+        <div id="computerBoard" class="board enemy-board" aria-label="Доска компьютера"></div>
+      </article>
+    </section>
+
+    <section class="legend" aria-label="Обозначения">
+      <span><i class="mark ship"></i> корабль</span>
+      <span><i class="mark hit"></i> попадание</span>
+      <span><i class="mark miss"></i> промах</span>
+      <span><i class="mark sunk"></i> уничтожен</span>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Итоговый проект: игра «Морской бой»</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
